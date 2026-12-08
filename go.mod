@@ -7,7 +7,7 @@ require (
 	github.com/sirupsen/logrus v1.10.2
 	github.com/urfave/cli/v2 v2.27.7
 	github.com/wneessen/go-mail v0.8.2
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 )
 
 require (
